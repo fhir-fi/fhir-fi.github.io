@@ -75,10 +75,15 @@ const Main = () => {
           Nordic Health Data Hackathons.
         </p>
         <p className="highlight">
-          <strong>The previous demos, especially the <Link to="../en/demo2025/index.html">FHIR Demo
-          2025</Link>, remain available as a valuable catalog of FHIR implementations and
-          implementers in the Nordics.</strong>
+          <strong>The previous demos remain available as a valuable catalog of FHIR implementations
+          and implementers in the Nordics.</strong>
         </p>
+        <ul>
+          <li><a href="https://fhir.fi/en/demo2025/index.html">FHIR Demo 2025</a></li>
+          <li><a href="https://fhir.fi/en/demo2024/index.html">FHIR Demo 2024</a></li>
+          <li><a href="https://fhir.fi/en/demo2023/index.html">FHIR Demo 2023</a></li>
+          <li><a href="https://fhir.fi/en/demo2022/index.html">FHIR Demo 2022</a></li>
+        </ul>
       </section>
       <section id="hackathons">
         <a href="#hackathons"><h1>Nordic Health Data Hackathons</h1></a>
@@ -152,14 +157,8 @@ const Main = () => {
         <section id="sweden-2026">
           <a href="#sweden-2026"><h2>Vitalis Hackathon 2026</h2></a>
           <p>
-            The third hackathon takes place in Gothenburg, Sweden, connected to the <a
+            The third hackathon took place in Gothenburg, Sweden, connected to the <a
             href="https://vitalis.nu/">Vitalis</a> conference.
-          </p>
-          <p>The date has been confirmed to be Friday, May 8. Mark your calendar!</p>
-          <p>
-            There is a public <a
-            href="https://chat.fhir.org/#narrow/channel/194447-nordics/topic/Swedish.20Health.20Data.20Hackathon.20-.20Call.20For.20Proposals/with/575395533"
-            >Call for Proposals</a> for the tracks and topics.
           </p>
           <p>
             <a className="call-to-action" href="https://hl7.se/fhir/vitalis-hackathon-2026/">See
@@ -167,17 +166,26 @@ const Main = () => {
           </p>
         </section>
         <section id="denmark-2026">
-          <a href="#denmark-2026"><h2>Denmark (to be confirmed)</h2></a>
+          <a href="#denmark-2026"><h2>Danish Hackathon 2026</h2></a>
           <p>
-            The autumn hackathon will be in Denmark. Tentatively connected to the <a
+            The fourth hackathon took place in Odense, Denmark, connected to the <a
             href="https://2025.e-sundhedsobservatoriet.dk/">Danish E-Health Observatory</a> event.
+          </p>
+          <p>
+            <a className="call-to-action" href="https://hl7.dk/fhir/hackathons/">See
+            the event page!</a>
           </p>
         </section>
         <section id="norway-2026">
           <a href="#norway-2026"><h2>Norwegian FHIR Hackathon 2026</h2></a>
           <p>
-            On fourth quarter we return to Norway, where the hackathon will again be organised as a
+            On fourth quarter we returned to Norway, where the hackathon was again organised as a
             side event of the <a href="https://ehin.no/">EHiN conference</a>.
+          </p>
+          <p>
+            <a className="call-to-action"
+            href="https://hl7norway.github.io/Norwegian-FHIR-Hackathon-2026/currentbuild/index.html"
+            >See the event page!</a>
           </p>
         </section>
       </section>
